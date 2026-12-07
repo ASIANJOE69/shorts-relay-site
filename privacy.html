@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Shorts Relay</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icon.png" alt="">
+      <a href="./">Shorts Relay</a>
+      <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    </header>
+
+    <h1>Privacy policy</h1>
+    <p class="muted">Last updated: 7 December 2026</p>
+
+    <p>Shorts Relay is a personal, non-commercial tool that its owner runs on their own computer to republish their own TikTok videos to their own YouTube channel. It has no other users. This page explains exactly what data it touches.</p>
+
+    <h2>Data from TikTok</h2>
+    <p>With the owner's permission (TikTok scopes <code>user.info.basic</code> and <code>video.list</code>), Shorts Relay reads:</p>
+    <ul>
+      <li>basic profile information: open ID, display name and avatar;</li>
+      <li>the list of the owner's own public videos and their details: video ID, caption, title, publish time, length, dimensions, cover image link and share link.</li>
+    </ul>
+    <p>It does not read followers, messages, comments, likes or any other account's data, and it cannot post to TikTok.</p>
+
+    <h2>Data from Google / YouTube</h2>
+    <p>With the owner's permission (Google scope <code>youtube.upload</code>), Shorts Relay can upload videos to the owner's YouTube channel. It cannot read, edit or delete existing videos, and it does not access any other Google data.</p>
+    <p>Shorts Relay's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Where data is stored</h2>
+    <ul>
+      <li>Everything stays on the owner's own computer, in a local database. There is no server, cloud backend, analytics or tracking.</li>
+      <li>Sign-in tokens and app keys are encrypted (AES-256-GCM) with a key protected by Windows so that only the owner's Windows account can use it.</li>
+    </ul>
+
+    <h2>Sharing</h2>
+    <ul>
+      <li>Video files, titles and descriptions are sent only to YouTube, to publish the owner's videos on the owner's channel.</li>
+      <li>If the owner turns on notifications, a short message with the video title and link is sent to the notification service the owner chose (for example ntfy, Discord or Slack).</li>
+      <li>No data is sold, rented or shared with anyone else.</li>
+    </ul>
+
+    <h2>Retention and deletion</h2>
+    <p>Data is kept on the owner's computer until the owner deletes it. Deleting the app's <code>data</code> folder removes all of it. Access can be revoked at any time in TikTok's app permissions settings and at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+    <h2>Changes</h2>
+    <p>If what Shorts Relay does with data changes, this page will be updated and the date above changed.</p>
+
+    <footer><a href="./">Home</a> · <a href="terms.html">Terms of service</a></footer>
+  </main>
+</body>
+</html>
